@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "caisse-tn": {
+      "type": "http",
+      "url": "https://caisse.tn/mcp"
+    }
+  }
+}

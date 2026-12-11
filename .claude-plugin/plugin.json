@@ -1,0 +1,15 @@
+{
+  "name": "caisse-tn",
+  "displayName": "caisse.tn",
+  "version": "1.0.0",
+  "description": "Record business expenses and check stock and sales for your caisse.tn stores.",
+  "author": {
+    "name": "Arev",
+    "email": "contact@caisse.tn",
+    "url": "https://caisse.tn"
+  },
+  "homepage": "https://caisse.tn/en/for-agents",
+  "repository": "https://github.com/Arev-tn/caisse-tn-claude-plugin",
+  "license": "MIT",
+  "keywords": ["retail", "point-of-sale", "expenses", "inventory", "sales"]
+}
