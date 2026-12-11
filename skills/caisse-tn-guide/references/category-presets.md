@@ -1,4 +1,4 @@
-# caisse.tn predefined categories
+# Caisse TN predefined categories
 
 Use the canonical name when suggesting a preset. English labels help match how the owner describes products. If the owner already has a matching active category, reuse it.
 

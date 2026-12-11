@@ -1,11 +1,10 @@
 {
   "name": "caisse-tn",
-  "displayName": "caisse.tn",
-  "version": "1.0.0",
-  "description": "Record business expenses and check stock and sales for your caisse.tn stores.",
+  "displayName": "Caisse TN",
+  "version": "1.1.0",
+  "description": "Run your shop from Claude: products and prices, stock, sales, expenses and suppliers, cashier profiles, customers, and promotions.",
   "author": {
     "name": "Arev",
-    "email": "contact@caisse.tn",
     "url": "https://caisse.tn"
   },
   "homepage": "https://caisse.tn",
