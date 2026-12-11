@@ -8,8 +8,11 @@
     "email": "contact@caisse.tn",
     "url": "https://caisse.tn"
   },
-  "homepage": "https://caisse.tn/en/for-agents",
+  "homepage": "https://caisse.tn",
+  "documentationUrl": "https://caisse.tn/en/for-agents",
+  "supportUrl": "https://caisse.tn/fr/a-propos#contact",
   "privacyPolicyUrl": "https://caisse.tn/legal/privacy-policy?lang=en",
+  "termsOfServiceUrl": "https://caisse.tn/legal/terms-of-use?lang=en",
   "repository": "https://github.com/Arev-tn/caisse-tn-claude-plugin",
   "license": "MIT",
   "keywords": [
