@@ -9,7 +9,14 @@
     "url": "https://caisse.tn"
   },
   "homepage": "https://caisse.tn/en/for-agents",
+  "privacyPolicyUrl": "https://caisse.tn/legal/privacy-policy?lang=en",
   "repository": "https://github.com/Arev-tn/caisse-tn-claude-plugin",
   "license": "MIT",
-  "keywords": ["retail", "point-of-sale", "expenses", "inventory", "sales"]
+  "keywords": [
+    "retail",
+    "point-of-sale",
+    "expenses",
+    "inventory",
+    "sales"
+  ]
 }
