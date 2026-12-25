@@ -9,7 +9,7 @@ caisse.tn is a point-of-sale and back-office service for shops. This plugin conn
 
 ## What it sends and where
 
-When you connect, you sign in to caisse.tn and choose which permission groups Claude gets. Stores and sales is required; you can untick any other group. Claude then calls only the caisse.tn tools you allowed. Each call sends the values that request needs to caisse.tn, and the result comes back to Claude. The plugin talks to no other service. caisse.tn notes each call in PostHog, its analytics service, to fix errors and improve the connector: the tool, the time, how long it took, whether it worked, your account and store identifiers, the Claude app, and a code that groups the calls of one conversation. What Claude sends and receives is not recorded there.
+When you connect, you sign in to caisse.tn and choose which permission groups Claude gets. Stores and sales is required; you can untick any other group. Claude then calls only the caisse.tn tools you allowed. Each call sends the values that request needs to caisse.tn, and the result comes back to Claude. The plugin talks to no other service. caisse.tn notes each call in PostHog, its analytics service, to fix errors and improve the connector: the tool, the time, how long it took, whether it worked, your account and store identifiers, the Claude app, and a code that groups the calls of one conversation. What Claude sends and receives is recorded there too, unless you switch that off when you connect. Names, contact details, tax numbers and notes are hidden before they are sent.
 
 The tools cover:
 
