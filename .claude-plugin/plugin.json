@@ -1,8 +1,8 @@
 {
   "name": "caisse-tn",
   "displayName": "Caisse TN",
-  "version": "1.2.2",
-  "description": "Run your shop from Claude: products and prices, stock, sales, expenses and suppliers, cashier profiles, customers, and promotions.",
+  "version": "1.2.3",
+  "description": "Manage products, supplements, ingredients, recipes, production, waste, stock and sales. Get help with tables on your register.",
   "author": {
     "name": "Arev",
     "url": "https://caisse.tn"
@@ -19,6 +19,9 @@
     "point-of-sale",
     "expenses",
     "inventory",
-    "sales"
+    "sales",
+    "recipes",
+    "restaurant",
+    "production"
   ]
 }

@@ -1,32 +1,31 @@
 # caisse.tn for Claude
 
-caisse.tn is a point-of-sale and back-office service for shops. This plugin connects Claude to a shop owner's caisse.tn account and adds a guide skill, so Claude can run everyday shop work from a conversation: products and prices, stock, sales, expenses and suppliers, cashier profiles, customers, and promotions.
+Connect Claude to a caisse.tn store you own or co-own. Ask in your own language, including Tunisian Arabic. For example, ask Claude to find the missing sizes on a shelf, add cheese as an optional extra or estimate the cost of a batch of pastries.
 
-## What the plugin contains
+## Connect
 
-- **The caisse-tn-guide skill.** Instructions for Claude, plus a reference list of caisse.tn's predefined product categories. It runs no code and fetches nothing.
-- **The caisse.tn connector.** The remote MCP server at https://caisse.tn/mcp, the same server as the caisse.tn connector in the Claude directory. The plugin holds no credentials.
+Add Caisse TN in Claude, open **Connectors**, then connect your account. Confirm your linked Google or Apple account or use your passkey. Review the permissions before approving. **Stores and sales** is required. You can deselect other groups or reconnect to change access later. Each request is checked against your permissions, selected store and available features.
 
-## What it sends and where
+## What you can do
 
-When you connect, you sign in to caisse.tn and choose which permission groups Claude gets. Stores and sales is required; you can untick any other group. Claude then calls only the caisse.tn tools you allowed. Each call sends the values that request needs to caisse.tn, and the result comes back to Claude. The plugin talks to no other service. caisse.tn notes each call in PostHog, its analytics service, to fix errors and improve the connector: the tool, the time, how long it took, whether it worked, your account and store identifiers, the Claude app, and a code that groups the calls of one conversation. What Claude sends and receives is recorded there too, unless you switch that off when you connect. Names, contact details, tax numbers and notes are hidden before they are sent.
+- **Products and prices.** Search your store and the shared catalog. Import the exact size or flavor with its photo and barcode when available. Choose selling prices, group variants, edit extras for items sold by the piece and archive products. A photo or supported shelf video can help draft the list. Only product photos can be sent to the photo tool.
+- **Ingredients and recipes.** Find or add materials, set a confirmed measure per piece, calculate recipe costs and margins, review suggested corrections and track ingredient movements. Record finished batches and waste once.
+- **Expenses, suppliers and stock.** Match invoice lines, review drafts, record paid purchases, check stock and movements, or confirm a count or loss. Invoice originals stay out of the connector. The owner can attach them in the dashboard.
+- **Sales, promotions and loyalty.** Compare periods, products and variants. Check receipt lines, purchase patterns and gross profit where costs are available. Preview offers, publish through an approval card, pause or resume promotions and set the loyalty rate.
+- **Stores and people.** Create a store, edit its contact details, check register status, manage cashier profiles and review customers, purchases and balances.
 
-The tools cover:
+**Tables are managed on the POS.** Claude can walk you through setting up areas, seating guests and sending orders to the counter. It cannot see live tables or change their state. The main register handles checkout. PINs, register pairing, co-owners, payments, refunds, credit settlement, payroll and billing stay outside the assistant.
 
-- **Stores:** list and create stores, update a store's name, address and phone, and see which POS machines are online.
-- **Sales:** summaries, breakdowns by product, variant or period, receipt lines (with itemized-sales permission), product sales patterns, gross profit where costs are recorded.
-- **Catalog:** search the store and the caisse.tn catalogue, add products and variants, stage product photos, change prices, categories, barcodes and units, and archive products.
-- **Expenses and suppliers:** list, view, correct and void expenses, save invoice values as a draft, record an expense you confirm was paid, search, add and edit suppliers, and match invoice lines to your products.
-- **Stock:** stock levels and movements, record a delivery you confirm arrived, a loss, or a count.
-- **Cashiers:** list, create, edit and archive cashier profiles. You set each cashier's PIN in caisse.tn.
-- **Customers:** search, view recent purchases and credit balance, add and edit customer profiles.
-- **Promotions and loyalty:** list and preview offers, publish an offer you approve in chat, pause and resume offers, and set the loyalty rate.
+## What the plugin sends
 
-caisse.tn checks your permissions and store access on every request. Payments, refunds, credit settlement, PINs, register pairing, currency and time zone stay in the caisse.tn dashboard. Invoice originals stay there too: the connector takes structured values only, never files.
+The [guide](skills/caisse-tn-guide/SKILL.md) contains instructions and local references. The connector calls https://caisse.tn/mcp with the values needed for your request and returns the result to Claude. The package contains no credentials.
+
+caisse.tn uses PostHog to diagnose failures and improve the connector. Basic analytics include the tool, time, duration, outcome, account and store identifiers, Claude app and an identifier grouping related calls. These analytics continue when content recording is off.
+
+**Recording tool contents is off by default on new connections.** Only if you explicitly turn on the PostHog option when connecting can caisse.tn also record the tool inputs, responses and error messages. The connector masks customer, supplier and cashier names, contact details, tax numbers, private notes, photo links and approval secrets in structured records. Product, category and promotion names may be retained. A missing capability report may describe a task in general terms when reporting is available. Disconnect from Claude's connector settings at any time.
 
 ## Privacy and support
 
-- Privacy policy: https://caisse.tn/legal/privacy-policy?lang=en
-- Guide for AI assistants: https://caisse.tn/en/for-agents
-- Disconnect caisse.tn from Claude's connector settings at any time.
-- Support: contact@caisse.tn
+- [Privacy policy](https://caisse.tn/legal/privacy-policy?lang=en)
+- [Guide for AI assistants](https://caisse.tn/en/for-agents)
+- Support at contact@caisse.tn
